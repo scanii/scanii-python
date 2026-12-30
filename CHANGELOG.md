@@ -1,6 +1,8 @@
 # Changelog
 
-## 1.1.0 — 2026-08-31
+## [Unreleased]
+
+## [1.1.0] — 2026-08-31
 
 ### Added
 
@@ -20,7 +22,7 @@
   `process_from_url()` in the README and docstrings. Neither is marked preview
   in the API contract; the methods themselves are unchanged.
 
-## 1.0.1 — 2026-08-15
+## [1.0.1] — 2026-08-15
 
 ### Changed
 
@@ -28,7 +30,7 @@
   (Dev dependencies are unpinned ranges resolved at install time; runtime
   `dependencies` remains empty — the published package is unchanged.)
 
-## 1.0.0 — 2026-05-05
+## [1.0.0] — 2026-05-05
 
 Initial release. Replaces the unmaintained `scanii.py` skeleton.
 
